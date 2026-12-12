@@ -1,0 +1,12 @@
+{
+  "local": "HXM_CLIENT_REQUIREMENTS.md; index.html; src/App.tsx",
+  "url": "https://hyperdrivexmedia.com/",
+  "entries": [
+    {
+      "name": "Hyperdrive X Media",
+      "description": "Hyperdrive X Media (HXM) builds brands through strategy and storytelling. Creative campaigns, personal branding, content production and social growth.",
+      "hero": "We make brands impossible to ignore.",
+      "positioning": "Creative marketing and content production"
+    }
+  ]
+}

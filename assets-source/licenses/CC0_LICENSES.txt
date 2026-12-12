@@ -1,0 +1,14 @@
+Creative Commons Zero (CC0 1.0 Universal) Public Domain Dedication Summary
+==========================================================================
+All HDRI and PBR texture packs stored in assets-source/hdri/ and assets-source/textures/
+were sourced directly from:
+1. Poly Haven (https://polyhaven.com/license) - CC0 1.0 Universal
+   - studio_small_09 (HDRI)
+   - fabric_leather_02 (Textures)
+   - metal_plate_02 (Textures)
+   - slate_floor_02 (Textures)
+2. ambientCG (https://docs.ambientcg.com/license/) - CC0 1.0 Universal
+   - Paper006 (Textures)
+
+Under CC0 1.0, creators waived all copyright and related rights globally.
+Assets may be copied, modified, distributed, and used in commercial production builds without permission or royalties.
