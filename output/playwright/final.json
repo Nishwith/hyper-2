@@ -1,0 +1,19 @@
+[
+  {
+    "width": 390,
+    "hash": "#feed",
+    "focusClear": true
+  },
+  {
+    "browserZoomEquivalent": "1440 at 200% reflow",
+    "result": [
+      720,
+      720
+    ]
+  },
+  {
+    "width": 1440,
+    "hash": "#feed",
+    "focusClear": true
+  }
+]

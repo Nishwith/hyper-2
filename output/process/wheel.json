@@ -1,0 +1,300 @@
+{
+  "start": 8105,
+  "startTime": 4073.60000000149,
+  "log": [
+    {
+      "ms": 4077.9000000003725,
+      "y": 7865,
+      "page": 239.515625,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": -240
+    },
+    {
+      "ms": 4790.300000000745,
+      "y": 8057,
+      "page": 47.515625,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": -48
+    },
+    {
+      "ms": 5712.300000000745,
+      "y": 8249,
+      "page": -0.484375,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": 144
+    },
+    {
+      "ms": 7857.4000000003725,
+      "y": 8441,
+      "page": -0.484375,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover",
+        "shot-concept"
+      ],
+      "dock": 701,
+      "delta": 336
+    },
+    {
+      "ms": 8482,
+      "y": 8633,
+      "page": -0.484375,
+      "step": "shot-concept",
+      "count": "02",
+      "photos": [
+        "shot-concept"
+      ],
+      "dock": 701,
+      "delta": 528
+    },
+    {
+      "ms": 9764.300000000745,
+      "y": 8825,
+      "page": -0.484375,
+      "step": "shot-concept",
+      "count": "02",
+      "photos": [
+        "shot-concept",
+        "shot-create"
+      ],
+      "dock": 701,
+      "delta": 720
+    },
+    {
+      "ms": 10333.700000001118,
+      "y": 9017,
+      "page": -0.484375,
+      "step": "shot-create",
+      "count": "03",
+      "photos": [
+        "shot-create"
+      ],
+      "dock": 701,
+      "delta": 912
+    },
+    {
+      "ms": 11804.10000000149,
+      "y": 9209,
+      "page": -0.484375,
+      "step": "shot-create",
+      "count": "03",
+      "photos": [
+        "shot-create",
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1104
+    },
+    {
+      "ms": 13097.200000001118,
+      "y": 9401,
+      "page": -0.484375,
+      "step": "shot-launch",
+      "count": "04",
+      "photos": [
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1296
+    },
+    {
+      "ms": 14917.200000001118,
+      "y": 9593,
+      "page": -0.484375,
+      "step": "shot-launch",
+      "count": "04",
+      "photos": [
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1488
+    },
+    {
+      "ms": 16224.400000000373,
+      "y": 9785,
+      "page": -144.484375,
+      "step": "shot-launch",
+      "count": "04",
+      "photos": [
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1680
+    },
+    {
+      "ms": 16918.900000000373,
+      "y": 9881,
+      "page": -240.484375,
+      "step": "shot-launch",
+      "count": "04",
+      "photos": [
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1776
+    },
+    {
+      "ms": 18280.900000000373,
+      "y": 9689,
+      "page": -48.484375,
+      "step": "shot-launch",
+      "count": "04",
+      "photos": [
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1584
+    },
+    {
+      "ms": 19299.5,
+      "y": 9497,
+      "page": -0.484375,
+      "step": "shot-launch",
+      "count": "04",
+      "photos": [
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1392
+    },
+    {
+      "ms": 20570.60000000149,
+      "y": 9305,
+      "page": -0.484375,
+      "step": "shot-launch",
+      "count": "04",
+      "photos": [
+        "shot-create",
+        "shot-launch"
+      ],
+      "dock": 701,
+      "delta": 1200
+    },
+    {
+      "ms": 21159,
+      "y": 9113,
+      "page": -0.484375,
+      "step": "shot-create",
+      "count": "03",
+      "photos": [
+        "shot-create"
+      ],
+      "dock": 701,
+      "delta": 1008
+    },
+    {
+      "ms": 22454.10000000149,
+      "y": 8921,
+      "page": -0.484375,
+      "step": "shot-create",
+      "count": "03",
+      "photos": [
+        "shot-concept",
+        "shot-create"
+      ],
+      "dock": 701,
+      "delta": 816
+    },
+    {
+      "ms": 23053.300000000745,
+      "y": 8729,
+      "page": -0.484375,
+      "step": "shot-concept",
+      "count": "02",
+      "photos": [
+        "shot-concept"
+      ],
+      "dock": 701,
+      "delta": 624
+    },
+    {
+      "ms": 24787.200000001118,
+      "y": 8537,
+      "page": -0.484375,
+      "step": "shot-concept",
+      "count": "02",
+      "photos": [
+        "shot-discover",
+        "shot-concept"
+      ],
+      "dock": 701,
+      "delta": 432
+    },
+    {
+      "ms": 25758.900000000373,
+      "y": 8345,
+      "page": -0.484375,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": 240
+    },
+    {
+      "ms": 27471.5,
+      "y": 8153,
+      "page": -0.484375,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": 48
+    },
+    {
+      "ms": 28459.200000001118,
+      "y": 7961,
+      "page": 143.515625,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": -144
+    },
+    {
+      "ms": 28900.200000001118,
+      "y": 7865,
+      "page": 239.515625,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": -240
+    },
+    {
+      "ms": 29644.5,
+      "y": 7865,
+      "page": 239.515625,
+      "step": "shot-discover",
+      "count": "01",
+      "photos": [
+        "shot-discover"
+      ],
+      "dock": 701,
+      "delta": -240
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+#process {
+  background: #133c31;
+  color: var(--paper);
+  padding-block: 6vw;
+  overflow: clip;
+}
+#process header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4vw;
+}
+#process h2 {
+  font-size: 6.7vw;
+  line-height: 0.91;
+}
+#process header p {
+  font-size: 3.4vw;
+}
+#process ol {
+  position: relative;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 2.5vw;
+}
+.stage {
+  width: 45%;
+  --indent: 5vw;
+}
+.stage button {
+  display: grid;
+  grid-template-columns: var(--indent) 1fr auto;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  min-height: 46px;
+  font: 670 3.1vw/1 Bricolage;
+  letter-spacing: -0.032em;
+  padding: 0;
+}
+.stage p {
+  padding: 6px 3vw 0 var(--indent);
+  font-size: clamp(16px, 1.23vw, 26px);
+  line-height: 1.4;
+  max-width: 44ch;
+}
+.stage-index {
+  position: relative;
+  font: 600 1.5vw/1 Bricolage;
+  background: #133c31;
+  border: 1px solid #fffb;
+  width: 3.2vw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  letter-spacing: 0;
+}
+.thread {
+  position: absolute;
+  top: 4%;
+  height: 80%;
+  width: 1px;
+  left: 1.6vw;
+  border-left: 2px dashed #f6f1e76b;
+}
+.stage[data-active='true'] button,
+.stage button:hover {
+  color: var(--lime);
+}
+.stage[data-active='true'] .stage-index {
+  color: var(--ink);
+  background: var(--lime);
+  border-color: transparent;
+}
+.pointer {
+  font: 400 0.75em Inter;
+  transition: rotate 0.2s;
+}
+.stage[data-active='true'] .pointer {
+  rotate: 45deg;
+}
+.study {
+  container-type: inline-size;
+  position: absolute;
+  width: 50%;
+  aspect-ratio: 1.22;
+  inset: 0 0 0 auto;
+  margin-block: auto;
+  pointer-events: none;
+  background-image:
+    linear-gradient(#eae9cd19 1px, transparent 1px),
+    linear-gradient(90deg, #eae9cd19 1px, transparent 1px);
+  background-size: 4.5cqw 4.5cqw;
+  border: 1px solid #eae9cd25;
+}
+.stage[data-active='false'] .study {
+  visibility: hidden;
+}
+.study > * {
+  position: absolute;
+}
+.stage[data-active='true'] .study > * {
+  animation: align 0.52s cubic-bezier(0.2, 0.68, 0.32, 1) backwards;
+}
+.stage[data-active='true'] .study > :nth-child(2) {
+  animation-delay: 0.06s;
+}
+@keyframes align {
+  from {
+    transform: translateY(14px) rotate(-4deg);
+    opacity: 0.45;
+  }
+}
+.study .memo {
+  font: 600 5.6cqw/0.97 Notes;
+  rotate: -7deg;
+  color: var(--lime);
+}
+.reference,
+.frames {
+  background: #fff8e8;
+  color: var(--ink);
+  padding: 1.6cqw;
+  box-shadow: 0 6px 14px #1113;
+}
+.reference {
+  width: 64%;
+  top: 11%;
+  left: 8%;
+  rotate: -9deg;
+  font: 600 4.4cqw Notes;
+}
+.reference picture {
+  aspect-ratio: 1.43;
+}
+.reference span {
+  display: block;
+  padding: 0.9cqw 0 0 1.1cqw;
+}
+.lens {
+  width: 39%;
+  aspect-ratio: 1;
+  top: 36%;
+  right: 12%;
+  border: 1.7cqw solid #1a1916;
+  outline: 2px solid #efe9dc;
+  border-radius: 50%;
+  box-shadow: -8px 10px 18px #1115;
+}
+.lens:after {
+  content: '';
+  position: absolute;
+  background: #1a1916;
+  height: 5cqw;
+  width: 22cqw;
+  top: 102%;
+  left: 77%;
+  rotate: 43deg;
+  border-radius: 3cqw;
+  border: 1px solid #efe9dc;
+}
+.lens picture {
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.lens img {
+  scale: 1.8;
+  object-position: 72% center;
+}
+.study-0 .memo {
+  top: 5%;
+  right: 4%;
+  rotate: 6deg;
+}
+.study svg {
+  fill: none;
+  stroke: var(--lime);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pencil-line {
+  top: 22%;
+  right: 2%;
+  width: 20%;
+}
+.frames {
+  width: 74%;
+  left: 12%;
+  top: 16%;
+  rotate: 5deg;
+}
+.study-1 .memo {
+  bottom: 5%;
+  left: 3%;
+}
+.inks {
+  width: 24%;
+  display: flex;
+  right: 6%;
+  top: 10%;
+  rotate: -7deg;
+  padding: 1cqw;
+  background: #fff8e8;
+}
+.inks i {
+  width: 33.33%;
+  aspect-ratio: 1;
+  background: #81200e;
+}
+.inks i + i {
+  background: #e2a955;
+}
+.inks i:last-child {
+  background: #222;
+}
+.study .circle {
+  width: 40%;
+  top: 49%;
+  left: 46%;
+  stroke: #e44120;
+  stroke-width: 5;
+}
+.viewfinder {
+  background: #171715;
+  top: 14%;
+  left: 8%;
+  width: 85%;
+  padding: 2.5cqw;
+  rotate: -4deg;
+}
+.viewfinder picture {
+  aspect-ratio: 1.83;
+}
+.viewfinder i {
+  position: absolute;
+  inset: 12% 9%;
+  border: 1px solid #fffd;
+}
+.crew {
+  width: 42%;
+  bottom: 1%;
+  left: -1%;
+}
+.study-2 .memo {
+  bottom: 8%;
+  right: 9%;
+}
+.posters {
+  inset: 0;
+}
+.posters picture {
+  position: absolute;
+  top: 15%;
+  left: 32%;
+  width: 36%;
+  aspect-ratio: 9/14;
+  border: 1.1cqw solid #fff9e8;
+}
+.posters picture:first-child {
+  left: 6%;
+  rotate: -13deg;
+  top: 9%;
+  width: 33%;
+  aspect-ratio: 0.83;
+}
+.posters picture:last-child {
+  left: 62%;
+  rotate: 13deg;
+  top: 36%;
+  width: 34%;
+  aspect-ratio: 1.5;
+}
+.posters img {
+  object-position: 64% center;
+}
+.study-3 .memo {
+  left: 8%;
+  bottom: 8%;
+}
+.signals {
+  width: 20%;
+  top: 7%;
+  right: 9%;
+}
+@media (max-width: 1000px) {
+  .stage {
+    --indent: 54px;
+    width: 47%;
+  }
+  .stage button {
+    font-size: 3.3vw;
+  }
+  .stage-index {
+    font-size: 16px;
+    width: 40px;
+  }
+  .stage p {
+    padding-right: 0;
+  }
+  .thread {
+    left: 20px;
+  }
+  .study {
+    width: 48%;
+  }
+}
+@media (max-width: 700px) {
+  #process {
+    padding-block: 54px;
+  }
+  #process header {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: start;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+  #process header p {
+    font-size: 25px;
+  }
+  #process h2 {
+    font-size: 11.4vw;
+  }
+  #process ol {
+    gap: 24px;
+  }
+  .stage {
+    width: 100%;
+    --indent: 50px;
+  }
+  .stage button {
+    font-size: clamp(24px, 6.6vw, 36px);
+  }
+  .stage p {
+    padding-top: 4px;
+    max-width: 35ch;
+  }
+  .stage .study {
+    position: relative;
+    margin: 20px 0 0 var(--indent);
+    width: calc(100% - var(--indent));
+    aspect-ratio: 1.22;
+    inset: auto;
+  }
+  .stage[data-active='false'] .study {
+    display: none;
+  }
+  .thread {
+    top: 20px;
+    bottom: 10%;
+    height: auto;
+  }
+  .stage[data-active='true'] .pointer {
+    rotate: 135deg;
+  }
+}
+.study-0 .memo {
+  right: 2%;
+  font-size: 5cqw;
+}
+.lens img {
+  transform-origin: 55% 0%;
+  object-position: 66% 50%;
+}
+.study-0 .reference {
+  width: 61%;
+}
+#process h2 {
+  letter-spacing: -0.02em;
+}
+
+.stage button {padding-right: .32em;}

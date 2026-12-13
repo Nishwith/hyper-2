@@ -1,0 +1,28 @@
+{
+  "browser": "160.0.8195.19",
+  "screens": [
+    "01-discover",
+    "02-concept",
+    "03-create",
+    "04-launch",
+    "compact",
+    "short",
+    "tablet",
+    "mobile",
+    "reduced"
+  ],
+  "checks": [
+    "Fresh direct #process entry",
+    "Click and Enter controls move the real document and select matching frames",
+    "Axe desktop showcase",
+    "Fast forward, release to CTA, reverse and exit above",
+    "Navigation link re-enters at Discover",
+    "Resize through narrow desktop, short, tablet, phone and desktop with one or zero spacers",
+    "Live reduced motion changes revert and restore pinning",
+    "Touch scroll advances naturally and WhatsApp stays fixed",
+    "Delayed Concept response holds Discover until the incoming image loads",
+    "All checks passed"
+  ],
+  "errors": [],
+  "axe": []
+}

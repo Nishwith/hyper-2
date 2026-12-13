@@ -1,0 +1,426 @@
+[
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\brief.css",
+    "Hash": "1D7CF082DC245C1D2EC70C70C1D034A2BFDC7C9206B55B15ADFF89E8AA7A37AC"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\editorial.css",
+    "Hash": "9060EEBDE2EEA528F1E315CF2F9A4ADDA6ED70EF3EDFBF2BC2144BBB12878C58"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\Editorial.tsx",
+    "Hash": "EAC6E2994B8C7F9532EAED7DB8A2EE427BAA72D25EE617A17ACB4469F1805CB2"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\EnquiryPage.tsx",
+    "Hash": "C8934BDBD2811F1B7FB1E0ECDCED809D2B14F03A816ED8B8CD1A7E26F7A42EEF"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\Exhibition.tsx",
+    "Hash": "47FBA68D489D1F54C3A915368D54B3FB426926FC0D02AF9163211C23812471E3"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\Hero.tsx",
+    "Hash": "9EDBDAAA4858EEE502892CA0FCE0E6B5EA6BD9A10FE427BA1EA05F1875838DF3"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\main.css",
+    "Hash": "397A3C22C8F0C59BDF262BD05FA5F09577184DC68CA071860F5D43CCF96F51EB"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\main.tsx",
+    "Hash": "269B315D86C9948B85A5371D625BB293DC36F7458808658BC0B31BA36438701A"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\motion.ts",
+    "Hash": "A0B3C809B6F6122A32E776B279914745A75E03AD515D31B533B9E9654A09DAC7"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\process.css",
+    "Hash": "E62B6DA40F923F5B7F6C701D16C0C5E5D868AFAE791CACDBBD5D61A095E9AFCE"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\Process.tsx",
+    "Hash": "65880B3863A6327ECEDC1AFB725AF59CC5438BFBED37E4EE4B433A6D20B38427"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\services.css",
+    "Hash": "3A2402347C47AB030E99682A70D281E50D3089B05C345CB5F6301BDA0B544594"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\Services.tsx",
+    "Hash": "D8A35DE4CD76EBF40CB00D75156964F1B799E974D355954EA4B6909CF12D674C"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\src\\WhatsApp.tsx",
+    "Hash": "F2CB29C0B80E6F903FF18BEB2180DDFCC5719009D18985E9CD8F72F43E438ACF"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\whatsapp-LICENSE.txt",
+    "Hash": "0FB3E11BD57E896C5A512AFD64864D28A37DE45D19835016C87CA1AD19EAD969"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\whatsapp.svg",
+    "Hash": "DC1DE80C69F87F91FF4570E40BAF8FF824A6FB81E617A9E054C26907CD608647"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\boards-small.webp",
+    "Hash": "850321DDB9A863B4FC8FC6C04D6CFF89ABA31E67BE0D9B78EC6C71146A035421"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\boards.webp",
+    "Hash": "83958188339FEF741A273A8C1FC774326F2C6E5DF08D0E7D9B0CCC5EC6D08C2C"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\brush.svg",
+    "Hash": "67871BEAA5675D0899F2C86F07D0FF118E8F7FF9168877B9B2A53CE7390899AF"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\clay-small.webp",
+    "Hash": "50F0835AD10E6520C6B2A30AAE9DAAD4E3FBC80F244C9C97FEF31164AD4E6418"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\clay.webp",
+    "Hash": "26B9DA26A61F2499E32D9261D7AFB0B5ECF5AE6E87614F095EE8214FC4AD7896"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\grain.webp",
+    "Hash": "80BEA7470195C12BD1BDF21ACE5A6B62ABB4AD8114A4817EB9090C332C7E2896"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\identity-small.webp",
+    "Hash": "22B571A5781A740310CC9F4E67C55FCD0D5B08F034CB2D63168E89511DDC664B"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\identity.webp",
+    "Hash": "C11FD7C0530210B3E64362D81B9A22012BF134C54EB7DA619370FD5C0CDFCEB4"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\megaphone-small.webp",
+    "Hash": "F5F7AEE8D7F17B7AC32E3921CB96CFC2182E1F5A5738B0762499FD586E56F36B"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\megaphone.webp",
+    "Hash": "77EEF4413561E88DBB769FF2310E5B68DF204A40D9315F6BDF9AC95459C4894A"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\muse-small.webp",
+    "Hash": "B3A42B5C38B4B2116E67A52914BF6EED4C42AF29253879C12668491CC8F9F6D7"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\muse.webp",
+    "Hash": "5A98ABE2312ED08EF10584575D36D259842A5E9DCBDBB883E0BF8ED428DF2BB0"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\operator-small.webp",
+    "Hash": "EA18D8B4222D9C643D4B56EB7CACF993D5092E4BEE5AC594BEEE8C6EB5FFE78A"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\operator.webp",
+    "Hash": "004ACCA96AEFC3522E66A6D4B50565B40344D9ECCECB31F8D7DF77F2395346B6"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\profile-small.webp",
+    "Hash": "8AD696EC8AA83285BE1130B98506D91834C00D6C222B1F5FB2EE6FB831FE863C"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\profile.webp",
+    "Hash": "35869A857B4D567FFADB19C52993A427C4047978ADADB3F0F6A14DA7A8487D75"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\soda-small.webp",
+    "Hash": "11AFC7FA5EE12F1DB5985CB4ECD477CFAEF7154D4B36E2228B6F80CA1ABC3328"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\soda.webp",
+    "Hash": "0FD2A68D3A9644067F86DEE36E3E307EF4DB34612D9F537B1055667E9E1D6B53"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\sprint-small.webp",
+    "Hash": "1E8F2249359895A2E0E4ECD7829EB495D6B6C9F8BCBC615B91EC14E47F58E280"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\sprint.webp",
+    "Hash": "A5AE6F50FA7C074686A2BDA2911D9BED69A32ADB5396D6A2A67F623EDF2A4DC8"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\concept-1536.webp",
+    "Hash": "1C127D901397A82B6461FD3F163154C3C4062641702DA3B7044C3D08B7BE3CA2"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\concept-540.webp",
+    "Hash": "9FDED864963FE33ACF6BF7A6FC40672EC768715470C5ACA72E672A793A59771A"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\concept-900.webp",
+    "Hash": "7083B4C66E659641B44105CD82726D1D47E904BB42AEE8AD8314A9C5F7498A0A"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\create-1536.webp",
+    "Hash": "4C0D418354742FC63AE154444491EC70C452383FF861FA1D245E2F8411BB5EEC"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\create-540.webp",
+    "Hash": "66DC2A3F721CBB44A7BB6E4D36FFE8CB3EC8F7855FB5179E2B69E7A904A28E50"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\create-900.webp",
+    "Hash": "671D858D32A0EB7351AC2010EE29E64CCA96DBF8098B50FBD7CAC887C0188151"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\discover-1536.webp",
+    "Hash": "48A72F534CC418350386359A458ABC005442BC6F76BA0B4760AEBF654BC5B734"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\discover-540.webp",
+    "Hash": "F73F64B2B3767F75E4A4F9307E00D5F98DD13CB9348872929AB44D25114EC0EF"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\discover-900.webp",
+    "Hash": "2E5A4E792457DD60D6BF912AB92F9EAD4E2E4242FCB7945EB9F08613A80D3DA9"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\launch-1536.webp",
+    "Hash": "C6038EE8E6D02BC27A3D7F055C768BDD023CF0977CBCA4AB3656F6F6ADF0753E"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\launch-540.webp",
+    "Hash": "538BD9BEB860A4CCF0CC2861A89455BDEE3C15382D55E35E5DBDC410C9A69664"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\launch-900.webp",
+    "Hash": "16BF3A7F1B16F6CD73070FCD429715EA4EFD5CED0457201CC147D20F5F3975D8"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\art\\process\\proofs.webp",
+    "Hash": "E65EE1EA4914C2BCFD092130C399141C7D1F21A8A92EA695A66AF3CF134AB4E2"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\assets\\branding\\hxm-mark.svg",
+    "Hash": "40EA47C6F54EF2697F049851550E2C61D09CDDAE495D1801BA956DEDFA5893F7"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\assets\\founders\\akhil-shaik.jpg",
+    "Hash": "8EB9D14C3020A300E80A9704029E2AFD869DF0A7809ADBAF4DDD4D7E237A4BF2"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\assets\\founders\\eshwar-bolegar.jpg",
+    "Hash": "DDAAEFB7FB98D4B78AF37CB0A22955A88C8CDC71B40DCCBD957952914FB68C1C"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\fonts\\bricolage-OFL.txt",
+    "Hash": "923F4DDF0FD39F9B7794AB0DF7332F3D95DC43E8AD7EC2289D6D9E8491177F51"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\fonts\\bricolage.woff2",
+    "Hash": "A756882D8A7802EBD4663B4544A62EBEDAFC7227C1C159AB95EEA61393AF3F8E"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\fonts\\caveat-OFL.txt",
+    "Hash": "163A2B400E16916AD3196296C946C526D0EFCE6BAF22A2164269FFC62FB9F671"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\fonts\\inter-ext.woff2",
+    "Hash": "34B9C504CAB7A73E37B746343A449132E56CF7B5481AF2CB81DC74DCFF25C956"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\fonts\\Inter-OFL.txt",
+    "Hash": "5B9321A4298CFEB6B34354164A1C3AFC3DB114569984C502B9B35D988FD58C57"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\fonts\\inter.woff2",
+    "Hash": "3100E775E8616CD2611BEECFA23A4263D7037586789B43F035236A2E6FBD4C62"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\fonts\\notes.woff2",
+    "Hash": "D51E2283010E661D9F3DAFDC9FF4B82B2EBCB2F7AA43CA48A105F5F68D46CC32"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\Dc8zJBGTnY3.jpg",
+    "Hash": "25327E97B9431F7DFFAE8260B4922E004DE92DD5C9213100B8230B4CBBF2988B"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\DdDiY-CSq3-.jpg",
+    "Hash": "34CFB8C4C4BD06A221B5C4B9040C3D04661AB1D919F9C9450489AD01A202DD16"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\De4YcWWy-nL.jpg",
+    "Hash": "289295E9C04D1A5B890F61DAAF398595BDC76E36BA1D6658BC4785125B5B881E"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\DeEFyBRE3WU.jpg",
+    "Hash": "E10F5752C663A3729E0B3A5CD99BEAF286522D6ED7B15ECFDE7E0CCC066C9905"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\Deo2n_HEooo.jpg",
+    "Hash": "A990E92F0A6084DF6140B39644021E066E14237D8AED3AC376C8C50C268BAD9F"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\DeoQf9RyFfk.jpg",
+    "Hash": "56D9FB54595DE821A6FE1C26D869F0F9AA99B661710382DB2E04D50649D8231A"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\Deq4kJ4SIYj.jpg",
+    "Hash": "2E054FAD7328DD3BD2BA018F738D94C3266173056C16CB4CBD6BC0CDCF48A195"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\DfM3ZUvyz5M.jpg",
+    "Hash": "97506CA4E3168340A15E3BF0240F89A603E61A94D128DA116ACBD7039BF2577B"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\public\\work\\DfrPzpxyyzU.jpg",
+    "Hash": "1CFE764EA1FB749BC186CAE25CF92839478CA100D769805F9E2B527D0AAF6C37"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\enquiry.ts",
+    "Hash": "3464ACEF8FD5103BE5B3AC4633BB1A987DE48AF863C287F236E34B819421B5F2"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\README.md",
+    "Hash": "1D88DDE8D9D550F51E5532C5287867F3EB235EFAD9B2DAE9DC0EFC81EEF079F6"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\branding\\client-logos\\.gitkeep",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\branding\\original-logo\\.gitkeep",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\fonts\\.gitkeep",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\footage\\.gitkeep",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\founders\\akhil-shaik.jpg",
+    "Hash": "8EB9D14C3020A300E80A9704029E2AFD869DF0A7809ADBAF4DDD4D7E237A4BF2"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\founders\\eshwar-bolegar.jpg",
+    "Hash": "DDAAEFB7FB98D4B78AF37CB0A22955A88C8CDC71B40DCCBD957952914FB68C1C"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\photography\\.gitkeep",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\assets\\portfolio\\.gitkeep",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\agency.json",
+    "Hash": "73A531FBD0BE92EEB95EA9BEC52AE19B8D9848047249ED8ADDF1DB1983BF4D88"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\brands.json",
+    "Hash": "FC16E660C93B9C63A590EE9077D7AD38D1CE5C2C2E57B0D9E876AF328360D705"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\contact.json",
+    "Hash": "70198AD7704498CA02E740645477DF2C3BEBC4234058218D69F868B406936359"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\enquiry.json",
+    "Hash": "63787A8707CFBD5420B0FE1797E578CBBB8EC03073FFA0825F56F3534F2D2791"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\founders.json",
+    "Hash": "23790208A70C41CF2FAD5EC1FDCD41D39F1967A2C47279D5CA155D5C39228399"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\portfolio.json",
+    "Hash": "87FD5D4DF1A2C045BC5E2CF123F19462309887107AB8D3D572E917F1CC2B6533"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\process.json",
+    "Hash": "67C340AB0B7985E74B8D1C0636813DD708FFB5E5373A44A0A70A49E41F92A2A1"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\services.json",
+    "Hash": "83EE9643F0BF88C19F467BDBC646E7672F4D932FDBF63F5EFE3DBDB4B5ABE4E1"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\content\\statistics.json",
+    "Hash": "DD6594417F2CF2C0F40EAB9C528636C09559518389AF55A12CDAF65E7014B1A8"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\shared\\types\\content.ts",
+    "Hash": "FEFC8A6A9CF02534A5A9126CAE8080DBB4E6619256F85A0B3BC99868BC9A4DC8"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\server\\config.ts",
+    "Hash": "BC6ADEACBD2AB4468CA3D34BA57C1A2C8411CD0560D82BBE80AF6CDDF0DEA4C3"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\server\\delivery.ts",
+    "Hash": "F4720787FD2B55C6CC4332F849D2DB2A96E31D133E5BC1CE98739D231F30F616"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\server\\handler.ts",
+    "Hash": "F233306E5C9D97A16F0D0CE74B2F7317727ACDCA4C179B5E9B87DDBABB930DE2"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\server\\jobs.ts",
+    "Hash": "5977F0BEC19F79E3BE66FC47C5989E5B16EB9C60B83A1DC2E3D92F4CB217AB56"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\api\\enquiry.ts",
+    "Hash": "428052724BE94FEB235E4D0CCD95BE3CCBCE257518D60866D2F4ADF28E839497"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\boards.png",
+    "Hash": "0731B240BD936DFE691A72F865233C1F8A73A9934F9F03DBA38C14167060F23E"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\clay.png",
+    "Hash": "87A8CB3AB5FC0BED64563A4256CBF3BDDA5A2F1AE49FB5099C6633DD138BB358"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\identity.png",
+    "Hash": "0B46B94A483036FAAD408AD57DE37E93831EC098FCDCCA7E219395A7DC59A5B5"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\megaphone.png",
+    "Hash": "5519D314D215F45AAF4998ACA93C85CA19261981687F1F5893D6B2676BBEC6ED"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\muse.png",
+    "Hash": "07999E4441CE182FAD0DE5D42769CECF1419F1C3355F422DFF64F4749A6B3E74"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\operator.png",
+    "Hash": "78E9BE41404CB0DFA2DD843AABBBEE86E1F106F6ABE1C9489B3CAEC1FB0AAB3B"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\profile.png",
+    "Hash": "F8C4C0336E11B74D66D7367BACED95CF8A27559C4A311A540987659DF10698ED"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\soda.png",
+    "Hash": "E3676BD124F10E32F78AFEB57A822FB02F52A1708615DED4FA4DD1C9955BC758"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\sprint.png",
+    "Hash": "F78737E48DBF19E5642AFF442988DC340B931BEA81B7DB633DE7E5B5072DB1BA"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\process\\concept.png",
+    "Hash": "3291AC1D8ECDFF0EA560C6E12FEC8F7C1D0D9DB59843E4CAAB3FE9E7145693F7"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\process\\create.png",
+    "Hash": "F8014763F946C7DF946121ED971AB727DEFB98D848E462DF513B275BD89EB056"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\process\\discover.png",
+    "Hash": "D0DF9E175593A7C246539AE8DC16E6CD228C19B1ACAE1F8D06D58932D9354A2B"
+  },
+  {
+    "Path": "C:\\Users\\Ache Nishwith\\OneDrive\\Documents\\ChatGPT\\hyderdrivexmedia\\sample-04-creativity-in-action\\originals\\process\\launch.png",
+    "Hash": "46BF8DC67DB256B0772D0BD45F42809B40E5ACA36193FB129761D2CAE97820AC"
+  }
+]

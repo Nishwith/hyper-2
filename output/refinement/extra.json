@@ -1,0 +1,55 @@
+[
+  {
+    "overflow": [],
+    "width": 1440,
+    "displayFont": "Bricolage, Inter, sans-serif",
+    "offset": 0,
+    "thumbs": 9,
+    "last": "09 / 09",
+    "first": "01 / 09"
+  },
+  {
+    "overflow": [],
+    "width": 390,
+    "displayFont": "Bricolage, Inter, sans-serif",
+    "offset": 0,
+    "thumbs": 9,
+    "last": "09 / 09",
+    "first": "01 / 09"
+  },
+  {
+    "overflow": [],
+    "width": 320,
+    "displayFont": "Bricolage, Inter, sans-serif",
+    "offset": 0,
+    "thumbs": 9
+  },
+  {
+    "overflow": [],
+    "width": 768,
+    "displayFont": "Bricolage, Inter, sans-serif",
+    "offset": 0,
+    "thumbs": 9
+  },
+  {
+    "overflow": [],
+    "width": 1024,
+    "displayFont": "Bricolage, Inter, sans-serif",
+    "offset": 0,
+    "thumbs": 9
+  },
+  {
+    "overflow": [],
+    "width": 1366,
+    "displayFont": "Bricolage, Inter, sans-serif",
+    "offset": 0,
+    "thumbs": 9
+  },
+  {
+    "overflow": [],
+    "width": 1920,
+    "displayFont": "Bricolage, Inter, sans-serif",
+    "offset": 0,
+    "thumbs": 9
+  }
+]

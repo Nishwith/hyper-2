@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HXM • Sample 04 refinement</title>
+<style>
+@font-face{font-family:Bricolage;src:url('../../public/fonts/bricolage.woff2')}@font-face{font-family:Inter;src:url('../../public/fonts/inter.woff2')}
+body{background:#f6f1e7;color:#171715;margin:0 auto 12vh;width:min(94%,1550px);font:16px/1.5 Inter,sans-serif}h1,h2{font:760 clamp(34px,5vw,88px)/.94 Bricolage;letter-spacing:-.03em}h2{font-size:clamp(26px,3vw,52px);margin:60px 0 22px}header,nav,.tabs{display:flex;align-items:center;gap:1em;flex-wrap:wrap}header{margin:30px 0 0;font-weight:600}a{color:inherit;text-underline-offset:4px}nav{margin-bottom:30px}.tabs{position:sticky;top:0;z-index:2;background:#f6f1e7;padding-block:12px;border-bottom:1px solid}button{background:none;color:inherit;border:1px solid;font:inherit;padding:10px 20px;cursor:pointer}button[aria-pressed=true]{color:#fff;background:#171715}section>div,.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1vw;align-items:start}figure{margin:0}figcaption{padding:9px 0;font-weight:600}img,video{max-width:100%;display:block}video{width:100%;max-height:72vh;background:#171715}main[data-device=mobile]{max-width:920px;margin-inline:auto}.films{grid-template-columns:3fr 1fr}section img{width:100%}main[data-device=mobile] img{max-width:390px} @media(max-width:650px){section>div,.films{grid-template-columns:1fr}.tabs{gap:6px}button{font-size:14px;padding:10px}body{width:90%}}
+</style>
+<header><img width="44" src="../../public/assets/branding/hxm-mark.svg" alt="">Hyperdrive X Media / Sample 04</header>
+<h1>Creativity in Action</h1>
+<nav><a href="http://127.0.0.1:4177/">Local preview</a><a href="http://127.0.0.1:4177/enquire/">Demo enquiry</a><a href="specimens.png">Type comparison</a><a href="after/desktop-home.jpg">Desktop page</a><a href="after/mobile-home.jpg">Mobile page</a><a href="#recordings">Recordings</a></nav>
+<div class="tabs"><button aria-pressed="true">Desktop</button><button aria-pressed="false">Mobile</button><button aria-pressed="false">Tablet</button></div>
+<main></main>
+<h2 id="recordings">Scroll recordings</h2>
+<div class="films"><video controls playsinline muted preload="metadata" poster="after/desktop-hero.jpg" src="desktop-review.mp4"></video><video controls playsinline muted preload="metadata" poster="after/mobile-hero.jpg" src="mobile-review.mp4"></video></div>
+<p>Review videos condense duplicate frames. Original timing is preserved in the <a href="desktop-scroll.webm">desktop</a> and <a href="mobile-scroll.webm">mobile</a> WebM files.</p>
+<script>
+const parts={hero:'Hero',drops:'Latest Drops',impact:'Impact',brands:'Brand wall',founders:'Founders',process:'Working board',closing:'Closing poster',footer:'Footer'}
+const tabs=[...document.querySelectorAll('button')]
+function show(tab){
+const device=tab.textContent.toLowerCase()
+tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===tab)))
+const main=document.querySelector('main')
+main.dataset.device=device
+main.replaceChildren()
+for(const [key,title] of Object.entries(parts)){
+ const section=document.createElement('section')
+ section.innerHTML='<h2>'+title+'</h2><div></div>'
+ for(const group of ['before','after']){
+ const path=group+'/'+device+'-'+key+'.jpg'
+ section.lastChild.insertAdjacentHTML('beforeend','<figure><figcaption>'+(group==='before'?'Before':'After')+'</figcaption><a href="'+path+'"><img src="'+path+'" alt="'+title+' '+group+'"></a></figure>')
+ }
+ main.append(section)
+}
+}
+tabs.forEach(t=>t.onclick=()=>show(t))
+show(tabs[0])
+</script></html>

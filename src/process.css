@@ -1,0 +1,300 @@
+#process {
+  background: #133c31;
+  color: var(--paper);
+  padding: 0;
+  --rule: 1px solid #f6f1e74a;
+}
+.process-page {
+  padding: clamp(56px, 6vw, 120px) var(--gutter);
+  background: #133c31;
+}
+#process header,
+.process-caption,
+.process-caption p,
+#process h3 > span {
+  display: flex;
+  align-items: center;
+}
+#process header {
+  justify-content: space-between;
+  margin-bottom: clamp(30px, 4vw, 76px);
+}
+#process h2 {
+  font-size: 6vw;
+  line-height: 0.96;
+}
+#process header p {
+  font-size: 3.25vw;
+}
+#process ol {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5vw 3.2vw;
+}
+#process li {
+  border-top: var(--rule);
+  padding-top: clamp(17px, 1.7vw, 35px);
+}
+#process h3 {
+  font-size: clamp(27px, 3.5vw, 70px);
+  font-weight: 660;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+#process h3 > span {
+  gap: 0.42em;
+}
+#process h3 b {
+  color: var(--lime);
+  font-size: 0.72em;
+  font-weight: 580;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+#process li p {
+  max-width: 47ch;
+  margin-top: 15px;
+  font-size: clamp(16px, 1.38vw, 24px);
+  line-height: 1.42;
+}
+.process-shot {
+  aspect-ratio: 3/2;
+  background: url(/art/process/proofs.webp) center top / 100% 400% no-repeat;
+}
+#process li:nth-child(2) .process-shot {
+  background-position-y: 33.333%;
+}
+#process li:nth-child(3) .process-shot {
+  background-position-y: 66.667%;
+}
+#process li:nth-child(4) .process-shot {
+  background-position-y: 100%;
+}
+.process-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.process-caption {
+  margin-bottom: 24px;
+}
+.process-caption p {
+  gap: 1em;
+  font:
+    650 clamp(20px, 2.3vw, 36px)/1.2 Bricolage,
+    Inter,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+.process-caption p span {
+  font:
+    450 clamp(14px, 1.1vw, 19px)/1.4 Inter,
+    sans-serif;
+  letter-spacing: 0;
+  color: #c9d6ca;
+}
+#process button,
+.process-count,
+.process-meter {
+  display: none;
+}
+
+/* Only the scoped desktop matchMedia context enables this layout. */
+#process[data-showcase] {
+  --photo: min(55vw, 96svh);
+  --rail: calc(89vw - var(--photo) - 4.6vw);
+}
+#process[data-showcase] .process-page {
+  height: 100svh;
+  padding-block: 0 4svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#process[data-showcase] header {
+  margin-bottom: clamp(25px, 4.6svh, 65px);
+}
+#process[data-showcase] h2 {
+  font-size: min(5.9vw, 10svh);
+}
+#process[data-showcase] header p {
+  font-size: min(3.25vw, 5.5svh);
+}
+#process[data-showcase] .process-spread {
+  position: relative;
+  display: flex;
+  flex-direction: column-reverse;
+}
+#process[data-showcase] .process-caption {
+  width: var(--photo);
+  margin: clamp(12px, 1.8svh, 30px) 0 0 auto;
+  gap: 1.2vw;
+}
+#process[data-showcase] .process-caption p {
+  font-size: clamp(17px, 1.5vw, 32px);
+  gap: 1vw;
+}
+#process[data-showcase] .process-caption p span {
+  font-size: clamp(13px, 1vw, 19px);
+}
+#process[data-showcase] .process-meter {
+  display: block;
+  flex: 1;
+  height: 2px;
+  background: #f6f1e74a;
+}
+.process-meter i {
+  display: block;
+  background: var(--lime);
+  height: 100%;
+  transform-origin: left;
+}
+#process[data-showcase] .process-count {
+  display: block;
+  font:
+    500 clamp(13px, 1.1vw, 22px) Inter,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.process-count output {
+  color: var(--lime);
+  font-weight: 750;
+}
+#process[data-showcase] ol {
+  grid-template-columns: var(--rail);
+  height: calc(var(--photo) * 2 / 3);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 0;
+  --indent: min(4.2vw, 7.5svh);
+}
+#process[data-showcase] li {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#process[data-showcase] li:last-child {
+  border-bottom: var(--rule);
+}
+#process[data-showcase] h3 {
+  position: relative;
+  font-size: min(2.82vw, 4.85svh);
+  margin: 0;
+}
+#process[data-showcase] h3 > span {
+  gap: 0;
+}
+#process[data-showcase] h3 b {
+  width: var(--indent);
+  color: inherit;
+  font-size: 0.72em;
+}
+#process[data-showcase] button {
+  display: flex;
+  position: absolute;
+  inset: 50% 0 auto;
+  transform: translateY(-50%);
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0;
+  min-height: 44px;
+  height: 110%;
+  width: 100%;
+}
+#process button svg {
+  width: 1.12em;
+  opacity: 0;
+}
+#process h3:has(button:hover:not([aria-current])) > span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.1em;
+}
+#process h3:has([aria-current]) {
+  color: var(--lime);
+}
+#process button[aria-current] svg {
+  opacity: 1;
+}
+#process[data-showcase] li p {
+  font-size: clamp(15px, min(1.21vw, 2.08svh), 25px);
+  line-height: 1.33;
+  margin: 0.4em 0 0 var(--indent);
+  max-width: 38ch;
+  letter-spacing: -0.012em;
+}
+#process[data-showcase] .process-shot {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: var(--photo);
+}
+#process[data-showcase] li:not(:has([aria-current])) p {
+  color: #cbd9d2;
+}
+@media (min-width: 1024px) and (max-width: 1199px) {
+  #process[data-showcase] ol {
+    height: calc(var(--photo) * 2 / 3 + 40px);
+    grid-template-rows: 1.16fr 1.16fr 1fr 1fr;
+  }
+  #process[data-showcase] .process-caption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+  }
+}
+@media (max-width: 767px) {
+  #process header {
+    align-items: start;
+    flex-direction: column-reverse;
+    gap: 18px;
+    margin-bottom: 23px;
+  }
+  #process header p {
+    font-size: clamp(24px, 6vw, 36px);
+  }
+  #process h2 {
+    font-size: 11.65vw;
+  }
+  #process h2 span {
+    display: block;
+  }
+  .process-caption p {
+    display: block;
+    font-size: clamp(21px, 5.5vw, 32px);
+  }
+  .process-caption p span {
+    display: block;
+    margin-top: 3px;
+    font-size: 15px;
+  }
+  #process ol {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  #process h3 {
+    font-size: clamp(29px, 7.8vw, 46px);
+  }
+  #process li p {
+    font-size: clamp(16px, 3.8vw, 20px);
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    #process:not([data-showcase]) h3 b {
+      animation: process-number linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+@keyframes process-number {
+  from {
+    transform: translateX(-7px);
+  }
+  to {
+    transform: none;
+  }
+}

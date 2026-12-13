@@ -1,0 +1,68 @@
+[
+  {
+    "width": 1440,
+    "errors": [],
+    "wheel": 520,
+    "loaded": true,
+    "transforms": 16,
+    "fields": [
+      [
+        "name",
+        true
+      ],
+      [
+        "brand",
+        true
+      ],
+      [
+        "phone",
+        true
+      ],
+      [
+        "email",
+        true
+      ],
+      [
+        "instagram",
+        true
+      ],
+      [
+        "industry",
+        true
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "errors": [],
+    "wheel": 520,
+    "loaded": true,
+    "transforms": 14,
+    "fields": [
+      [
+        "name",
+        true
+      ],
+      [
+        "brand",
+        true
+      ],
+      [
+        "phone",
+        true
+      ],
+      [
+        "email",
+        true
+      ],
+      [
+        "instagram",
+        true
+      ],
+      [
+        "industry",
+        true
+      ]
+    ]
+  }
+]
