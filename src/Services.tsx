@@ -132,10 +132,17 @@ export default function Services() {
         </div>
       </article>
       <article className="story" id="brand-storytelling">
-        <Print className="potter" name="clay-portrait" />
+        <Print
+          className="potter"
+          name="clay-portrait"
+          alt="A ceramicist shaping clay at her wheel in a sunlit workshop"
+        />
         <Caption index={2} />
-        <figure className="hands" aria-hidden="true">
-          <Print name="clay-hands" />
+        <figure className="hands">
+          <Print
+            name="clay-hands"
+            alt="The ceramicist’s hands shaping the rim of a terracotta pot"
+          />
           <figcaption>In her hands</figcaption>
         </figure>
       </article>

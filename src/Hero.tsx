@@ -1,32 +1,19 @@
+import { Arrow } from './Arrow'
 import { useRef } from 'react'
 import { gsap } from 'gsap'
 import { useGSAP } from '@gsap/react'
 import agency from '../shared/content/agency.json'
 gsap.registerPlugin(useGSAP)
-export function Arrow({ angle = 0 }) {
-  return (
-    <svg
-      aria-hidden="true"
-      width="20"
-      height="20"
-      viewBox="0 0 24 24"
-      style={{ rotate: angle + 'deg' }}
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.9"
-    >
-      <path d="M4 20 19 5M5 5h14v14" />
-    </svg>
-  )
-}
 export function Print({
   name,
   className = '',
   early = false,
+  alt = '',
 }: {
   name: string
   className?: string
   early?: boolean
+  alt?: string
 }) {
   return (
     <picture className={className}>
@@ -35,10 +22,12 @@ export function Print({
         srcSet={'/art/' + name + '-small.webp'}
       />
       <img
-        alt=""
+        alt={alt}
         src={'/art/' + name + '.webp'}
         loading={early ? 'eager' : 'lazy'}
-        fetchPriority={early ? 'high' : 'auto'}
+        fetchPriority={
+          early && (name === 'operator' || name === 'muse') ? 'high' : 'auto'
+        }
       />
     </picture>
   )

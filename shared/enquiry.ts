@@ -32,8 +32,6 @@ export const steps = [
 ] as const satisfies { label: string; fields: readonly (keyof Enquiry)[] }[]
 
 export type FieldErrors = Partial<Record<keyof Enquiry, string>>
-export type PublicConfig = { mode: 'demo' } | { mode: 'live'; siteKey: string }
-export type Receipt = { ok: true; mode: 'demo' | 'live'; id: string; whatsappUrl?: string }
 
 function text(value: unknown) {
   return typeof value === 'string' ? value.trim() : ''

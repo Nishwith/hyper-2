@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
-import { Arrow } from './Hero'
+import { Arrow } from './Arrow'
 import projects from '../shared/content/portfolio.json'
-import contacts from '../shared/content/contact.json'
+import { contact } from './contact'
 
 const works = projects.entries
 const date = new Intl.DateTimeFormat('en-GB', {
@@ -133,7 +133,7 @@ export default function Exhibition() {
           <i style={{ width: (100 * (active + 1)) / works.length + '%' }} />
         </span>
         <a
-          href={contacts.entries[0].instagram}
+          href={contact.instagram}
           target="_blank"
           rel="noreferrer"
         >

@@ -1,10 +1,7 @@
 node_modules/
 dist/
-.vercel/
+.recovery/
+.verify/
 .env
 .env.*
-!.env.example
-artifacts/**
-!artifacts/**/
-!artifacts/**/.gitkeep
-!artifacts/README.md
+*.log

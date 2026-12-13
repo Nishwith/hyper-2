@@ -1,31 +1,34 @@
-# Creativity in Action · Sample 04
+# Hyperdrive X Media
 
-[Open the development site](http://127.0.0.1:4177/) · [Demo enquiry](http://127.0.0.1:4177/enquire/) · [Production preview](http://127.0.0.1:4277/)
+Static React, TypeScript and Vite site with GSAP motion. Use Node 22.12+ or 24 and npm from this directory.
 
-From this directory use Node 22.12+ or Node 24, npm ci and npm run dev. Run npm run build for the independent dist bundle and npm run preview for production QA. Local Vite middleware mounts the unchanged demo handler at /api/enquiry. It receives an empty environment. No deployment, real messages or submissions are needed.
+| Command | Purpose |
+| --- | --- |
+| `npm ci` | Install locked dependencies |
+| `npm run dev` | Develop at http://127.0.0.1:4177/ |
+| `npm run build` | Type-check and build the production site in `dist/` |
+| `npm run preview` | Inspect that build at http://127.0.0.1:4277/ |
+| `npm run build:preview` | Create a temporary build marked noindex. Rebuild for production before release. |
 
-## Handoff
+## Hosting
 
-[Current refinement gallery](output/refinement/review.html) · [New QA and design notes](docs/Refinement.md) · [Source checkpoint](output/refinement/checkpoint.tar)
+Publish only `dist/` at the site root. On Cloudflare Pages use this directory as the project root, the production build command above and output `dist`. For other hosts, serve directory indexes and apply the policies from `public/_headers`. Both `/` and `/enquire/` have their own HTML. Unknown paths should use the 404 page. No SPA rewrite, server function, environment variable or database is required.
 
-- [Direction, inventory and motion plan](docs/Direction.md)
-- [Art sources, rights and update instructions](docs/Assets.md)
-- [Original review and performance baseline](docs/QA.md)
-- [Original screenshot and recording index](output/playwright/review.html)
+The production URL in `shared/content/contact.json` feeds the footer, canonical URLs, social tags, robots and sitemap. Update metadata in `vite.config.ts`. Keep previews excluded from indexing and verify response headers before release.
 
-## Changed files
+## Enquiries
 
-All changes are limited to sample-04-creativity-in-action.
+The formatted international `phone` in `shared/content/contact.json` supplies the call link and both WhatsApp flows via `src/contact.ts`. The approved digits are 917702531118. Edit the general greeting in that JSON and the detailed message in `src/projectMessage.ts`. Questions and validation are in `src/EnquiryPage.tsx` and `shared/enquiry.ts`.
 
-| Area | Contents |
-|---|---|
-| Application | index.html, src/main.tsx and main.css for navigation, route selection, frame and hero styles. Hero.tsx owns artwork and entrance. Services.tsx, services.css and motion.ts own the six studies. Exhibition.tsx owns the archive. Process.tsx and process.css own the interactive storyboard. Editorial.tsx and editorial.css cover the remaining sections. |
-| Enquiry | EnquiryPage.tsx and brief.css adapt Sample 03's demo form, WhatsApp.tsx reuses its contact link. |
-| Standalone data and infrastructure | shared, server, api and qa/enquiry.test.ts package the existing contracts and approved copy locally. Vite, TypeScript, ports and npm files keep the sample independent. |
-| Media | originals stores source art. public holds fonts, art, HXM assets, portfolio JPGs and the WhatsApp icon. |
-| Verification | qa scripts reproduce browser checks, captures, scroll recordings, motion, performance and asset encoding. output contains results. docs contains plans, prompts, checksums, dimensions and observations. |
+Answers stay in page memory. Continuing opens a WhatsApp URL containing the answers, which can enter browser history. The visitor reviews and sends the message. For long messages or blocked redirects, use Copy enquiry. Confirm privacy wording and test the handoff on client devices before launch.
 
-## Rerunning checks
+## Image replacements and rights
 
-Run npm test. With the production preview running, run npm run test:browser, node qa/motion.mjs, node qa/capture.mjs, node qa/record.mjs and node qa/measure.mjs sequentially. Use Playwright Chromium and its bundled FFmpeg. The optional qa/look.mjs checks the development build. Run node qa/assets.mjs only when regenerating WebP delivery files from the nine core studies. Use node qa/assets.mjs --service-art for just the [three replacement service illustrations](docs/Assets.md). The review HTML lives outside the published bundle.
+Replace files in `public/` using the existing filenames, dimensions and crops. Rebuild after changes.
 
+- `assets/branding/hxm-mark.svg` is HXM’s original logo and favicon. Keep the artwork unchanged.
+- HXM founder photos live in `assets/founders/`. HXM portfolio thumbnails use `work/<code>.jpg`. Source URLs and destinations are in `shared/content/founders.json` and `portfolio.json`.
+- `art/` holds the hero, service and closing studies. Replace the full and `-small.webp` versions together. Keep the two pottery views separate. The social and distribution frames use separate crops. See `src/Hero.tsx`, `Services.tsx` and `Editorial.tsx`.
+- `art/process/` uses 3:2 images at 540, 900 and 1536 pixels wide plus the four stacked previews in `proofs.webp`. Maintain their order in `src/Process.tsx`.
+
+The concept artwork was made with OpenAI ImageGen for this site. Confirm publication rights for artwork and client material before launch. The local recovery copy retains source artwork and provenance. Inter, Bricolage Grotesque and Caveat have OFL notices under `public/fonts/`. Keep the Bootstrap Icons and React MIT notices in `public/`. GSAP and its React adapter use the [GSAP standard licence](https://gsap.com/standard-license/).

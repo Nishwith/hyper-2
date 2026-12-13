@@ -1,11 +1,11 @@
-import contact from '../shared/content/contact.json'
+import { whatsappLink } from './contact'
 
 export default function WhatsApp() {
   return (
     <div className="contact-dock">
       <a
         className="whatsapp pill"
-        href={contact.entries[0].whatsapp}
+        href={whatsappLink()}
         target="_blank"
         rel="noreferrer"
       >

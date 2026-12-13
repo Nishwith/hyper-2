@@ -1,7 +1,8 @@
 import { useRef } from 'react'
 import { gsap } from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { Arrow, Print } from './Hero'
+import { Print } from './Hero'
+import { Arrow } from './Arrow'
 import Services from './Services'
 import Exhibition, { folio } from './Exhibition'
 import Process from './Process'
@@ -9,10 +10,9 @@ import founders from '../shared/content/founders.json'
 import stats from '../shared/content/statistics.json'
 import clients from '../shared/content/brands.json'
 import agency from '../shared/content/agency.json'
-import contacts from '../shared/content/contact.json'
-import './editorial.css'
+import { whatsappLink } from './contact'
 import './process.css'
-export const contact = contacts.entries[0]
+
 
 function Impact() {
   const [photographed, audience, ...remaining] = stats.entries
@@ -150,7 +150,7 @@ function Closing() {
             Enquire now <Arrow />
           </a>
           <a
-            href={contact.whatsapp}
+            href={whatsappLink()}
             target="_blank"
             rel="noreferrer"
             className="work-link"

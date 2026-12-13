@@ -5,9 +5,8 @@
     {
       "email": "hyperdrivexmedia@gmail.com",
       "phone": "+91 77025 31118",
-      "tel": "tel:+917702531118",
       "instagram": "https://www.instagram.com/hyperdrivexmedia/",
-      "whatsapp": "https://api.whatsapp.com/send/?phone=917702531118&text=Hi+Hyperdrive+X+Media%2C+I%E2%80%99d+like+to+discuss+a+project.&type=phone_number&app_absent=0"
+      "greeting": "Hi Hyperdrive X Media, I’d like to discuss a project."
     }
   ]
 }
